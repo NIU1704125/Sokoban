@@ -365,8 +365,7 @@ class JocTest {
 	 * Tècnica: disseny per contracte (postcondició d'estat Final).
 	 */
 	@Test
-	void testFinalitzar()
-	{
+	void testFinalitzar(){
 		assertEquals(joc.getEstat(), Estat.Selector);
 		joc.finalitzarJoc();
 		assertEquals(joc.getEstat(), Estat.Final);
